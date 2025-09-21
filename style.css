@@ -1,0 +1,188 @@
+:root {
+    /*Fuente Colorhunt*/
+    --color-primary: #1A2A80; 
+    --color-secondary: #748DAE;
+    --color-tertiary: #476EAE;
+    --color-hover: #3B38A0;
+    --color-text: #FFFFFF;
+    --color-black: #000000;
+}
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+/* Banner */
+.header-banner {
+    flex: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0 0;
+}
+
+/* Sección de entrada */
+.input-section {
+    flex: 60%;
+    background-color: var(--color-secondary);
+    border: 1px solid var(--color-black);
+    border-radius: 64px 64px 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+}
+
+/* Tipografias y Títulos */
+.main-title {
+    font-size: 48px;
+    font-family: "Merriweather", serif;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--color-text);
+}
+
+.section-title {
+    font-family: "Inter", serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin: 10px 0;
+    text-align: center;
+}
+
+/* Contenedores de formulario y botón */
+.input-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+/* Estilos de entrada de texto */
+.input-name {
+    flex: 1;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid var(--color-black);
+    border-right: none;
+    border-radius: 25px 0 0 25px;
+    font-family: "Merriweather", serif;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilos de botón */
+button {
+    padding: 15px 30px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    border: 2px solid var(--color-black);
+    border-radius: 25px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 300px;
+    margin-top: 20px;
+}
+
+.boton-agregar {
+    background-color: var(--color-tertiary);
+    color: var(--color-text);
+    border-radius: 0 25px 25px 0;
+}
+
+.boton-agregar:hover {
+    background-color: var(--color-hover);
+}
+
+/* Botón de sortear título */
+.boton-sortear {
+    background-color: var(--color-tertiary);
+    color: var(--color-text);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.boton-sortear:hover {
+    background-color: var(--color-hover);
+}
+
+.boton-sortear img {
+    margin-right: 40px;
+}
+
+/* Listas */
+ul {
+    list-style-type: none;
+    color: var(--color-text);
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    margin: 20px 0;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Estilos de la lista de nombres */
+.name-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 15px;
+    margin-bottom: 5px;
+    background-color: var(--color-tertiary);
+    border-radius: 10px;
+}
+
+.result-list {
+    margin-top: 15px;
+    color: var(--color-primary);
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Estilos del botón eliminación */
+.boton-eliminar {
+    color: var(--color-text); /* Color del icono */
+    font-weight: bold;
+    font-size: 1.2em; /* Tamaño un poco más grande */
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.boton-eliminar:hover {
+    transform: scale(1.2); /* Efecto de escala al pasar el mouse */
+}
+
+/* Ocultar un elemento */
+.hidden {
+    display: none;
+}
